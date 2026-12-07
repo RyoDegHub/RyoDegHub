@@ -85,6 +85,19 @@ I run a multi-agent development loop: **Grok Bot** specialists, **local LLMs** o
 
 ### Tech stack
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square&logo=microsoft365&logoColor=white)
+![Copilot](https://img.shields.io/badge/Microsoft%20Copilot-7A3DFF?style=flat-square&logo=microsoftcopilot&logoColor=white)
+![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=flat-square&logo=microsoftsharepoint&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Grok](https://img.shields.io/badge/Grok-000000?style=flat-square)
+![Local LLMs](https://img.shields.io/badge/Local%20LLMs-RTX%205090-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
+
 Python · PowerShell · C# / Unity · Microsoft 365 · Copilot / Copilot Studio · SharePoint · Entra ID · Grok · local LLMs · Obsidian · Solana
 
 Most of my work lives in private repos; happy to demo on request.
